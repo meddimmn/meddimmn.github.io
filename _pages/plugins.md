@@ -1,4 +1,5 @@
 ---
+published: false # TEMP: hidden until reviewed
 layout: page
 title: plugins
 permalink: /plugins/

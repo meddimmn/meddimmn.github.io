@@ -1,4 +1,5 @@
 ---
+published: false # TEMP: hidden until reviewed
 layout: page
 title: SHAKER
 description: Open-source Python framework simulating rock dissolution (CNRS-IRAP)

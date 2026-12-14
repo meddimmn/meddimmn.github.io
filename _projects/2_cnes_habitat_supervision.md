@@ -1,4 +1,5 @@
 ---
+published: false # TEMP: hidden until reviewed
 layout: page
 title: Astronaut Habitat Supervision (CNES)
 description: Centralized supervision software and IoT proof of concept with the AMAIA AI assistant

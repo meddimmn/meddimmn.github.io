@@ -1,4 +1,5 @@
 ---
+published: false # TEMP: hidden until reviewed
 layout: default
 permalink: /blog/
 title: blog

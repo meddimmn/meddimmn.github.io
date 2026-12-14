@@ -1,4 +1,5 @@
 ---
+published: false # TEMP: hidden until reviewed
 layout: page
 title: Phobos Regolith Excavation Models
 description: Robotic excavation in micro-gravity, Keio University Space Robotics Group

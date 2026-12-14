@@ -1,4 +1,5 @@
 ---
+published: false # TEMP: hidden until reviewed
 layout: page
 title: Quadruped Robot Control with Reinforcement Learning
 description: RL locomotion control implemented in PyTorch (Keio University)

@@ -22,7 +22,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false # TEMP
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
@@ -42,4 +42,4 @@ I'm **Meddi Moumouni**, an aerospace engineering student at [ISAE-SUPAERO](https
 - **Space robotics:** exchange research student at Keio University, Tokyo, in Genya Ishigami's Space Robotics Group.
 - **Student life:** SupaeroMoon Science Team Leader (space robotics for ERC), Supaero Space Section (rocketry for EuRoC), OSE tutoring and outreach.
 
-You can find the details in my [CV](/cv/), my [projects](/projects/), or reach me through the links below.
+You can reach me through the links below.
