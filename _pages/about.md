@@ -17,7 +17,7 @@ selected_papers: false # no publications yet
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # TEMP: hidden until reviewed
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -31,8 +31,7 @@ I'm **Meddi Moumouni**, an aerospace engineering student at [ISAE-SUPAERO](https
 
 ### What I'm working on
 
-- **Academic project for the French Space Command (CDE):** an operational Rendezvous and Proximity Operations (RPO) maneuver planning tool for GEO and LEO satellites.
-- **Graduate coursework with the University of Colorado Boulder** (remote): Spacecraft Dynamics and Control Specialization by Pr. Hanspeter Schaub.
+- **Graduate coursework with the University of Colorado Boulder** (remote): Spacecraft Dynamics and Control Specialization by Prof. Hanspeter Schaub.
 - **A physical rover testbed** based on Papaya Pathfinder, to build practical mechatronics and GNC skills.
 
 ### Background
