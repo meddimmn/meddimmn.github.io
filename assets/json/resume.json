@@ -1,0 +1,49 @@
+{
+  "basics": {
+    "name": "Meddi Moumouni",
+    "label": "Aerospace Engineering Student (GNC, AOCS & Space Systems)",
+    "url": "https://meddimmn.github.io",
+    "summary": "ISAE-SUPAERO aerospace engineering student specializing in GNC, AOCS, and Space Systems Engineering. Interested in autonomous Rendezvous and Proximity Operations, relative dynamics, and closed-loop control.",
+    "location": {
+      "city": "Toulouse",
+      "countryCode": "FR"
+    },
+    "profiles": [
+      { "network": "GitHub", "username": "meddimmn", "url": "https://github.com/meddimmn" },
+      { "network": "LinkedIn", "username": "meddi-moumouni", "url": "https://linkedin.com/in/meddi-moumouni" }
+    ]
+  },
+  "work": [
+    {
+      "name": "CNES - Spaceship FR",
+      "position": "Space Systems Engineering Intern",
+      "startDate": "2026-03",
+      "endDate": "2026-08",
+      "highlights": ["Astronaut habitat supervision software", "IoT + Home Assistant + AMAIA AI assistant proof of concept"]
+    },
+    {
+      "name": "CNRS - IRAP",
+      "position": "Planetary Science Research Engineer Intern",
+      "startDate": "2025-04",
+      "endDate": "2025-09",
+      "highlights": ["SHAKER: open-source Python framework simulating rock dissolution"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "ISAE-SUPAERO",
+      "area": "Aerospace Engineering (GNC)",
+      "studyType": "Engineering Diploma",
+      "startDate": "2023-09",
+      "endDate": "2027-09"
+    }
+  ],
+  "skills": [
+    { "name": "Space Systems", "keywords": ["GNC", "Control Theory", "Space Mechanics", "MATLAB"] },
+    { "name": "Programming", "keywords": ["Python", "C/C++", "Java", "PyTorch"] }
+  ],
+  "languages": [
+    { "language": "French", "fluency": "Native" },
+    { "language": "English", "fluency": "C1" }
+  ]
+}

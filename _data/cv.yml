@@ -1,0 +1,129 @@
+cv:
+  name: Meddi Moumouni
+  label: Aerospace Engineering Student (GNC, AOCS & Space Systems)
+  email: "meddi.moumouni [at] gmail [dot] com" # protected from scrapers
+  location: Toulouse, France
+  image: ""
+  summary: ISAE-SUPAERO aerospace engineering student specializing in GNC, AOCS, and Space Systems Engineering. Interested in autonomous Rendezvous and Proximity Operations, relative dynamics, and closed-loop control. Seeking a Fall 2027 PhD, VIE or junior engineer position focusing on autonomous GNC, systems engineering, safety-critical orbital operations, docking and in-orbit servicing missions, and Hardware-in-the-Loop validation & testing.
+
+  social_networks:
+    - network: GitHub
+      username: meddimmn
+    - network: LinkedIn
+      username: meddi-moumouni
+
+  sections:
+    Education:
+      - institution: ISAE-SUPAERO
+        location: Toulouse, France
+        url: https://www.isae-supaero.fr/en/
+        area: Aerospace Engineering (GNC, Control Theory & Space Systems)
+        studyType: Engineering Diploma (MSc equivalent)
+        start_date: 2023-09
+        end_date: 2027-09
+        courses: "Space Mechanics, AOCS, Control, Mission Analysis, Systems Engineering, Autonomy & Machine Learning"
+        highlights:
+          - "Academic project: developing a Rendezvous and Proximity Operations (RPO) maneuver planning and attitude computation tool for GEO & LEO satellites (CCSDS-compliant)."
+          - "Control course challenge (satellite track, upcoming): will design robust AOCS and line-of-sight control for a flexible space telescope, to be validated by Monte Carlo campaigns on a satellite control benchmark."
+          - "Award: winner of the 2026 Quantum Defense Hackathon (French Air and Space Force category, Grand Palais, Paris)."
+          - "Engagement & clubs: SupaeroMoon Science Team Leader (Space Robotics for ERC), OSE Tutoring & Outreach Program, Supaero Space Section (Rocketry for EuRoC)."
+
+      - institution: University of Colorado Boulder
+        location: Remote Learning
+        url: https://www.colorado.edu/
+        area: Aerospace, Aeronautical & Astronautical Engineering
+        studyType: Graduate Coursework
+        start_date: 2026-03
+        end_date: present
+        highlights:
+          - "Ongoing: Spacecraft Dynamics and Control Specialization (120h module) by Prof. Hanspeter Schaub."
+          - "Completed: Introduction to Systems Engineering Specialization (65h module) by Prof. William Van Atten."
+          - "Completed: Control Systems Analysis: Modeling of Dynamic Systems (15h module) by Prof. Lucy Pao."
+
+      - institution: Keio University
+        location: Tokyo, Japan
+        url: https://www.keio.ac.jp/en/
+        area: Space Robotics
+        studyType: Exchange Research Student
+        start_date: 2025-09
+        end_date: 2026-03
+        highlights:
+          - "Lab: Space Robotics Group (Genya Ishigami's Lab)."
+          - "Research project: developed models for milli-gravity regolith collection tools using Ansys Rocky and MATLAB Simscape."
+          - "CS project: implemented Reinforcement Learning control for a quadruped robot using PyTorch."
+          - "Honors & funding: awarded international mobility fellowships from Fondation ISAE-SUPAERO and GIFAS."
+
+      - institution: Lycée Pierre de Fermat
+        location: Toulouse, France
+        area: CPGE MPSI / PSI* (intensive preparatory classes for Grandes Écoles, ranked #1 for PSI major)
+        studyType: Preparatory classes
+        start_date: 2021-09
+        end_date: 2023-07
+
+    Experience:
+      - company: CNES (French Space Agency) - Spaceship FR
+        position: Space Systems Engineering Intern
+        location: Toulouse, France
+        start_date: 2026-03
+        end_date: 2026-08
+        highlights:
+          - Developed software for a centralized astronaut habitat supervision system.
+          - Engineered a Proof of Concept integrating IoT sensors and Home Assistant with the AMAIA AI assistant.
+          - Participated in the ESA training on ECSS (European Cooperation for Space Standardization) standards in June 2026.
+
+      - company: CNRS - IRAP (Institute for Research in Astrophysics and Planetology)
+        position: Planetary Science Research Engineer Intern
+        location: Toulouse, France
+        start_date: 2025-04
+        end_date: 2025-09
+        highlights:
+          - Developed SHAKER, an open-source Python framework (Pandas, NumPy, SQLite) simulating rock dissolution.
+          - Observed mission operations workflows for NASA Mars rovers Perseverance and Curiosity (SuperCam/ChemCam).
+
+      - company: The Mars Society - MDRS (Mars Desert Research Station), Crew 311
+        position: Analog Astronaut & GreenHab Officer
+        location: Hanksville, UT, USA
+        start_date: 2025-02
+        end_date: 2025-03
+        highlights:
+          - Operated and maintained the GreenHab biological life-support module during a 1-month isolated Martian analog simulation.
+          - Conducted experiments for research centers including CNES, ESA, KTH, UCF, CNRS, IRAP, TU Delft and ISAE-SUPAERO.
+
+    Projects:
+      - name: Building and modifying an open-source rover
+        summary: "Robotics, Mechatronics, CAD, GNC"
+        start_date: 2026-07
+        end_date: present
+        highlights:
+          - Designing my own rover based on the Papaya Pathfinder open-source rover to develop practical mechatronics skills.
+
+    Skills:
+      - name: Space Systems & Engineering
+        icon: fa-solid fa-satellite
+        keywords: "GNC, AOCS, Control Theory, Space Mechanics, Robotics, ECSS, MATLAB/Simulink, Simscape, CAD, Ansys Rocky, Patrius, VTS"
+
+      - name: Software & Programming
+        icon: fa-solid fa-code
+        keywords: "Python, C/C++, Java, PyTorch, Git, Linux, Docker, SQL, Unreal Engine, Quantum Computing (PennyLane)"
+
+    Languages:
+      - name: French
+        summary: "Native"
+
+      - name: English
+        summary: "C1 (Duolingo English Test 135)"
+
+      - name: Italian
+        summary: "B1"
+
+      - name: Japanese
+        summary: "A2"
+
+    Interests:
+      - name: Sports
+        icon: fa-solid fa-person-running
+        keywords: "Trail Running, Swimming, Tennis, Bouldering"
+
+      - name: Arts & Culture
+        icon: fa-solid fa-palette
+        keywords: "Painting, Piano, Debating Club"
