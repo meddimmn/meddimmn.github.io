@@ -8,14 +8,14 @@ middle_name:
 last_name: Moumouni
 contact_note: >
   Email (click to copy): <a href="#" class="al-email-protect" data-eu="meddi.moumouni" data-ed="gmail.com">meddi.moumouni<span class="al-email-sep"> [at] </span>gmail<span class="al-email-sep"> [dot] </span>com</a>
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
+description: >- # the ">-" symbol means to ignore newlines until "footer_text:"
   French aerospace engineering student at ISAE-SUPAERO specializing in GNC, AOCS and space systems engineering. Interested in autonomous rendezvous and proximity operations, relative dynamics and closed-loop control. Looking for a PhD, VIE or junior engineer position starting in Fall 2027.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: aerospace engineering, GNC, AOCS, space systems engineering, rendezvous and proximity operations, ISAE-SUPAERO # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 🛰️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://meddimmn.github.io # the base hostname & protocol for your site
@@ -109,9 +109,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: /assets/img/meddi_moumouni.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
